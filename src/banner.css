@@ -10,6 +10,9 @@
   border-bottom: 1px solid rgba(255, 255, 255, .14);
   isolation: isolate;
 }
+.college-banner::before, .college-banner::after { content: ''; position: absolute; left: 0; right: 0; height: 1px; z-index: 3; pointer-events: none; background: linear-gradient(90deg, transparent, rgba(198,149,41,.55), transparent); }
+.college-banner::before { top: 0; }
+.college-banner::after { bottom: 0; }
 .college-banner canvas {
   display: block;
   width: 100%;

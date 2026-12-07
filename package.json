@@ -1,7 +1,7 @@
 {
   "name": "kfupm-college-banners",
   "version": "1.0.0",
-  "description": "Standalone animated KFUPM college banners — canvas, ES modules, no dependencies.",
+  "description": "Standalone animated KFUPM college banners built with three.js WebGL \u2014 ES modules, no dependencies.",
   "type": "module",
   "exports": {
     ".": "./src/banner.js",
@@ -9,6 +9,7 @@
   },
   "files": [
     "src",
+    "vendor",
     "README.md",
     "LICENSE"
   ],
