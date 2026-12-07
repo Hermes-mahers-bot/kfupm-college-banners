@@ -1,0 +1,23 @@
+{
+  "name": "kfupm-college-banners",
+  "version": "1.0.0",
+  "description": "Standalone animated KFUPM college banners — canvas, ES modules, no dependencies.",
+  "type": "module",
+  "exports": {
+    ".": "./src/banner.js",
+    "./styles.css": "./src/banner.css"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "kfupm",
+    "banners",
+    "canvas",
+    "animation",
+    "college"
+  ],
+  "license": "MIT"
+}
